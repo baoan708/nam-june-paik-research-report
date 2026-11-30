@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1120px;
+  margin: auto;
+  padding: 32px clamp(16px, 5vw, 48px) 48px;
+  background: #eef3f5;
+  color: #232c33;
+  font: 17px/1.6 Arial, sans-serif;
+}
+
+header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
+  align-items: center;
+  gap: 24px;
+  padding: 25px 0;
+  border-block: 1px solid #a9b9c2;
+}
+
+.subtitle, figcaption {
+  font: 0.76rem/1.5 Consolas, monospace;
+}
+
+h1 {
+  margin: 14px 0;
+  font-size: clamp(2.6rem, 7.6vw, 6.1rem);
+  line-height: 0.9;
+  letter-spacing: -0.07em;
+}
+
+.subtitle, h1, a, #highlights {
+  color: #21445d;
+}
+
+.tagline {
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+figure, p {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.header-image img {
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #a9b9c2;
+}
+
+figcaption {
+  margin-top: 8px;
+  color: #455560;
+}
+
+.paragraphs {
+  display: grid;
+  gap: 30px;
+  margin: 32px 0;
+}
+
+.introduction {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 125px;
+  gap: 28px;
+  align-items: center;
+}
+
+.introduction p {
+  max-width: 62ch;
+}
+
+.works {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.works section {
+  padding: 20px;
+  border-top: 3px solid #668ca5;
+  background: #ffffff;
+}
+
+h2 {
+  margin: 0 0 10px;
+  font: 1.55rem/1.18 Georgia, serif;
+}
+
+/* Both artwork paragraphs use this style. */
+.work-note {
+  color: #35434c;
+  font-family: Georgia, serif;
+}
+
+#key-takeaway {
+  padding: 17px 20px;
+  background: #d9e8f0;
+  color: #243841;
+  font-weight: bold;
+}
+
+footer {
+  padding-top: 20px;
+  border-top: 1px solid #a9b9c2;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 680px) {
+  header, .works, .introduction {
+    grid-template-columns: 1fr;
+  }
+
+  .portrait-image {
+    max-width: 125px;
+  }
+}
+
